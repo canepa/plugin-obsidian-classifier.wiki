@@ -1,4 +1,4 @@
-**Version 2.0.11** | [GitHub](https://github.com/canepa/plugin-obsidian-classifier) | [Report Issues](https://github.com/canepa/plugin-obsidian-classifier/issues)
+[GitHub](https://github.com/canepa/plugin-obsidian-classifier) | [Report Issues](https://github.com/canepa/plugin-obsidian-classifier/issues)
 
 ---
 
@@ -708,5 +708,3 @@ Built with the [Obsidian API](https://github.com/obsidianmd/obsidian-api)
 ---
 
 **Last Updated**: January 2026  
-**Plugin Version**: 2.0.11  
-**Minimum Obsidian Version**: 0.15.0
